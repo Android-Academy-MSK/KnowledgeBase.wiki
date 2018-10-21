@@ -4,6 +4,16 @@
 * [Course links](#course-links)
 * [Useful materials for android developer](#useful-materials-for-android-developer)
 
+## Course timetable
+* **#6 Persistency. Alexander Blinov** <br>
+30.10.2018
+* **#7 Fragments. Eugene Matsyuk** <br>
+06.11.2018
+* **#8 Background and Services. Eugene Matsyuk** <br>
+13.11.2018
+* **#9 Architecture. Alexey Bykov** <br>
+27.11.2018
+
 ## Course links
 * [Lectures & Homework](https://drive.google.com/open?id=104nGaRQJD8K_Lrh_HwZOi_EMEwydA8mK)
 * [Videos](https://www.youtube.com/watch?v=WySd3L0G4PQ&list=PLjLCGE4bVpHChlptwNJW3is1lvO5wxFBu)
