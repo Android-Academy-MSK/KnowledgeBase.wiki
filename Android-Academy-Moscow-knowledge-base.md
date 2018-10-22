@@ -1,18 +1,36 @@
 ## Structure
 
-* Course timetable
+* [Course timetable](#course-timetable)
 * [Course links](#course-links)
 * [Useful materials for android developer](#useful-materials-for-android-developer)
 
 ## Course timetable
+* *#0 Intro. Yonatan Levin* <br>
+05.09.2018 - Avito
+* *#1 Hellow word. Sergey Ryabov* <br>
+11.09.2018 - Avito
+* *#2 Views. Alexander Blinov* <br>
+19.09.2018 - Avito
+* *#3 List and adapters. Sergey Ryabov* <br>
+26.09.2018 - Avito
+* *#4 Threads. Alena Manyukhina* <br>
+10.10.2018 - Avito
+* *#5 Networking. Alexey Bykov* <br>
+16.10.2018 - Avito
 * **#6 Persistency. Alexander Blinov** <br>
-30.10.2018
+30.10.2018 - SuperJob
 * **#7 Fragments. Eugene Matsyuk** <br>
-06.11.2018
+06.11.2018 - SuperJob
 * **#8 Background and Services. Eugene Matsyuk** <br>
-13.11.2018
+13.11.2018 - SuperJob
 * **#9 Architecture. Alexey Bykov** <br>
-27.11.2018
+27.11.2018 - SuperJob
+* **#10 Missing parts. Alexander Blinov** <br>
+04.12.2018 - SuperJob
+* **#11 Preparing to hackaton (lecture). Alena Manyukhina** <br>
+12.12.2018 - SuperJob
+* **#12 Hackaton!** <br>
+15.12.2018 - Avito
 
 ## Course links
 * [Lectures & Homework](https://drive.google.com/open?id=104nGaRQJD8K_Lrh_HwZOi_EMEwydA8mK)
