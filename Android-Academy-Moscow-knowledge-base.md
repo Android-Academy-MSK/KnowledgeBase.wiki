@@ -13,7 +13,7 @@
 19.09.2018 - Avito
 * *#3 List and adapters. Sergey Ryabov* <br>
 26.09.2018 - Avito
-* *#4 Threads. Alena Manyukhina* <br>
+* *#4 Threads. Alyona Manyukhina* <br>
 10.10.2018 - Avito
 * *#5 Networking. Alexey Bykov* <br>
 16.10.2018 - Avito
@@ -27,7 +27,7 @@
 27.11.2018 - SuperJob
 * **#10 Missing parts. Alexander Blinov** <br>
 04.12.2018 - SuperJob
-* **#11 Preparing to hackaton (lecture). Alena Manyukhina** <br>
+* **#11 Preparing to hackaton (lecture). Alyona Manyukhina** <br>
 12.12.2018 - SuperJob
 * **#12 Hackaton!** <br>
 15.12.2018 - Avito
