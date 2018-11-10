@@ -101,11 +101,11 @@ Must-have для тех, кто хочет разобраться, зачем о
 
 ### Useful articles
 
-[Антон Дудаков — Рождение, жизнь и смерть, или Что происходит с приложением в системе](https://www.youtube.com/watch?v=EId85wGrVNw)
-[Android Application Launch explained: from Zygote to your Activity.onCreate()](https://android.jlelse.eu/android-application-launch-explained-from-zygote-to-your-activity-oncreate-8a8f036864b)
-[Making Retrofit Work For You by Jake Wharton](https://www.youtube.com/watch?v=t34AQlblSeE)
-[Advocating Against Android Fragments](https://medium.com/square-corner-blog/advocating-against-android-fragments-81fd0b462c97)
-[Demystifying Android’s commitAllowingStateLoss()](https://medium.com/inloopx/demystifying-androids-commitallowingstateloss-cb9011a544cc)
+[Антон Дудаков — Рождение, жизнь и смерть, или Что происходит с приложением в системе](https://www.youtube.com/watch?v=EId85wGrVNw) <br>
+[Android Application Launch explained: from Zygote to your Activity.onCreate()](https://android.jlelse.eu/android-application-launch-explained-from-zygote-to-your-activity-oncreate-8a8f036864b) <br>
+[Making Retrofit Work For You by Jake Wharton](https://www.youtube.com/watch?v=t34AQlblSeE) <br>
+[Advocating Against Android Fragments](https://medium.com/square-corner-blog/advocating-against-android-fragments-81fd0b462c97) <br>
+[Demystifying Android’s commitAllowingStateLoss()](https://medium.com/inloopx/demystifying-androids-commitallowingstateloss-cb9011a544cc) <br>
 
 
 
