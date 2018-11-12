@@ -7,11 +7,11 @@
 ## Course timetable
 * *#0 Intro. Yonatan Levin* <br>
 05.09.2018 - Avito
-* *#1 Hellow word. Sergey Ryabov* <br>
+* *#1 Hello world. Sergey Ryabov* <br>
 11.09.2018 - Avito
 * *#2 Views. Alexander Blinov* <br>
 19.09.2018 - Avito
-* *#3 List and adapters. Sergey Ryabov* <br>
+* *#3 Lists and adapters. Sergey Ryabov* <br>
 26.09.2018 - Avito
 * *#4 Threads. Alyona Manyukhina* <br>
 10.10.2018 - Avito
@@ -27,9 +27,9 @@
 27.11.2018 - SuperJob
 * **#10 Missing parts. Alexander Blinov** <br>
 04.12.2018 - SuperJob
-* **#11 Preparing to hackaton (lecture). Alyona Manyukhina** <br>
+* **#11 Preparing to the hackathon (lecture). Alyona Manyukhina** <br>
 12.12.2018 - SuperJob
-* **#12 Hackaton!** <br>
+* **#12 Hackathon!** <br>
 15.12.2018 - Avito
 
 ## Course links
